@@ -1,0 +1,15 @@
+{
+  "siteName": "Plan Large",
+  "tagline": "le matériel des créateurs vidéo, expliqué simplement",
+  "description": "Guides clairs pour choisir son matériel vidéo : micros, stabilisateurs, éclairage et réglages pour filmer au téléphone ou à l'hybride.",
+  "url": "https://plan-large.vercel.app",
+  "accent": "#ff4f1f",
+  "amazonTag": "",
+  "kicker": "Guides matériel vidéo",
+  "heroTitle": "Filmer mieux sans se ruiner",
+  "heroText": "Micros, stabilisateurs, lumière : des guides concrets pour choisir le bon matériel selon ce que tu filmes vraiment.",
+  "itemsName": "guides",
+  "pickTitle": "Les modèles dont on parle",
+  "nav": [["Guides", "/"], ["À propos", "/a-propos/"]],
+  "disclosure": "En tant que Partenaire Amazon, Plan Large réalise un bénéfice sur les achats remplissant les conditions requises. Les liens vers Amazon sont des liens affiliés : ça ne change rien au prix pour toi."
+}
